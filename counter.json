@@ -1,6 +1,11 @@
 {
   "records": [
     {
+      "date": "10.12.2026",
+      "year_num": 59,
+      "global_num": 1729
+    },
+    {
       "date": "03.12.2026",
       "year_num": 58,
       "global_num": 1728
@@ -211,9 +216,9 @@
       "global_num": 1687
     },
     {
-      "date": "10.12.2026",
-      "year_num": 59,
-      "global_num": 1729
+      "date": "17.12.2026",
+      "year_num": 60,
+      "global_num": 1730
     }
   ]
 }
